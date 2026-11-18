@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blacksburgrestoration.com/sitemap.xml
